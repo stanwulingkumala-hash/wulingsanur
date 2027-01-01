@@ -38,43 +38,39 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.94);backdrop-fi
   position: relative;
 }
 
+
 .menu-dots {
   background: transparent;
   color: white;
   border: none;
-  font-size: 32px;
+  font-size: 0;
   cursor: pointer;
-  padding: 4px 12px;
+  padding: 10px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
 
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  right: 0;
-  top: 45px;
-  min-width: 180px;
-  background: #101c30;
-  border: 1px solid #263a55;
-  border-radius: 12px;
-  padding: 8px;
-  z-index: 100;
-  box-shadow: 0 10px 30px rgba(0,0,0,.3);
-}
-
-.dropdown-menu a {
+.menu-dots::before,
+.menu-dots::after {
+  content: "";
   display: block;
-  color: white;
-  text-decoration: none;
-  padding: 12px;
-  border-radius: 8px;
+  width: 23px;
+  height: 2px;
+  background: white;
+  border-radius: 5px;
 }
 
-.dropdown-menu a:hover {
-  background: #203653;
-}
-
-.dropdown-menu.show {
+.menu-dots span {
   display: block;
+  width: 23px;
+  height: 2px;
+  background: white;
+  border-radius: 5px;
 }
 
 </style>
@@ -86,15 +82,17 @@ header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.94);backdrop-fi
     <a class="brand" href="#home">WULING <span>SANUR</span></a>
 
     <div class="menu-container">
-      <button class="menu-dots" onclick="toggleMenu()" aria-label="Buka menu">
-        ⋮
-      </button>
+      
+<button class="menu-dots" onclick="toggleMenu()" aria-label="Buka menu">
+  <span></span>
+</button>
+
 
       <div class="dropdown-menu" id="dropdownMenu">
         <a href="#home" onclick="toggleMenu()">Home</a>
         <a href="#unit" onclick="toggleMenu()">Pilihan Unit</a>
         <a href="#promo" onclick="toggleMenu()">Promo</a>
-        <a href="#kontak" onclick="toggleMenu()">Kontak</a>
+        <a href="#kontak" onclick="toggleMenu()">Tentang</a>
         <a href="https://wa.me/6285385007287" target="_blank">Chat Stan</a>
       </div>
     </div>
