@@ -9,7 +9,7 @@
 
 <style>
 :root {
-  color-scheme: dark;
+  color-scheme:dark;
   --bg:#071426;
   --surface:rgba(18,39,65,.78);
   --surface2:#10243d;
@@ -25,7 +25,7 @@
   color-scheme:light;
   --bg:#f2f6fc;
   --surface:rgba(255,255,255,.78);
-  --surface2:#ffffff;
+  --surface2:#fff;
   --text:#142033;
   --muted:#68788e;
   --blue:#087be8;
@@ -34,9 +34,7 @@
   --shadow:0 18px 50px rgba(20,50,90,.09);
 }
 
-* {
-  box-sizing:border-box;
-}
+* {box-sizing:border-box}
 
 html {
   scroll-behavior:smooth;
@@ -52,18 +50,9 @@ body {
   transition:background .25s,color .25s;
 }
 
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button,input,select,textarea {
-  font:inherit;
-}
-
-button {
-  cursor:pointer;
-}
+a {color:inherit;text-decoration:none}
+button,input,select,textarea {font:inherit}
+button {cursor:pointer}
 
 .wrap {
   width:min(1120px,calc(100% - 32px));
@@ -97,9 +86,7 @@ header {
   white-space:nowrap;
 }
 
-.brand span {
-  color:var(--cyan);
-}
+.brand span {color:var(--cyan)}
 
 .nav-actions {
   display:flex;
@@ -107,8 +94,7 @@ header {
   gap:8px;
 }
 
-.theme-toggle,
-.menu-toggle {
+.theme-toggle,.menu-toggle {
   width:42px;
   height:42px;
   display:grid;
@@ -119,9 +105,7 @@ header {
   background:var(--surface2);
 }
 
-.theme-toggle {
-  font-size:19px;
-}
+.theme-toggle {font-size:19px}
 
 .menu-toggle {
   gap:5px;
@@ -163,9 +147,7 @@ header {
   box-shadow:var(--shadow);
 }
 
-.dropdown-menu.show {
-  display:block;
-}
+.dropdown-menu.show {display:block}
 
 .dropdown-menu a {
   display:block;
@@ -179,9 +161,7 @@ header {
   color:var(--cyan);
 }
 
-.menu-container {
-  position:relative;
-}
+.menu-container {position:relative}
 
 /* BUTTON */
 
@@ -308,9 +288,7 @@ header {
 
 /* GENERAL SECTIONS */
 
-.section {
-  padding:65px 0;
-}
+.section {padding:65px 0}
 
 .section-head {
   margin-bottom:28px;
@@ -332,10 +310,7 @@ header {
   margin:8px 0;
 }
 
-.section-head p,
-.muted {
-  color:var(--muted);
-}
+.section-head p,.muted {color:var(--muted)}
 
 /* MODEL CARDS */
 
@@ -356,9 +331,7 @@ header {
   transition:transform .2s;
 }
 
-.model:hover {
-  transform:translateY(-4px);
-}
+.model:hover {transform:translateY(-4px)}
 
 .model-icon {
   height:165px;
@@ -396,9 +369,7 @@ header {
   font-size:12px;
 }
 
-.variant strong {
-  color:var(--cyan);
-}
+.variant strong {color:var(--cyan)}
 
 .model-link {
   display:inline-block;
@@ -407,6 +378,31 @@ header {
   font-size:13px;
   font-weight:800;
 }
+
+/* COLOR SELECTOR */
+
+.color-picker {margin-top:15px}
+
+.color-picker label {
+  display:block;
+  margin-bottom:7px;
+  color:var(--muted);
+  font-size:12px;
+  font-weight:750;
+}
+
+.color-picker select {
+  width:100%;
+  padding:11px 12px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--surface2);
+  color:var(--text);
+  font-size:13px;
+  outline:none;
+}
+
+.color-picker select:focus {border-color:var(--cyan)}
 
 /* PROMO */
 
@@ -429,9 +425,7 @@ header {
   -webkit-backdrop-filter:blur(16px);
 }
 
-.promo-panel p {
-  color:#c3d4e6;
-}
+.promo-panel p {color:#c3d4e6}
 
 .pill-list {
   display:flex;
@@ -495,9 +489,7 @@ header {
   font-size:14px;
 }
 
-.contact-row:last-child {
-  border:0;
-}
+.contact-row:last-child {border:0}
 
 .contact-row strong {
   display:block;
@@ -517,9 +509,7 @@ header {
   font-weight:750;
 }
 
-.form input,
-.form select,
-.form textarea {
+.form input,.form select,.form textarea {
   display:block;
   width:100%;
   margin-top:6px;
@@ -535,9 +525,7 @@ header {
   resize:vertical;
 }
 
-.form .btn {
-  width:100%;
-}
+.form .btn {width:100%}
 
 .fine {
   color:var(--muted);
@@ -579,50 +567,25 @@ footer {
   transition:.2s;
 }
 
-.wa-float:hover {
-  transform:scale(1.08);
-}
+.wa-float:hover {transform:scale(1.08)}
 
-/* TABLET AND DESKTOP */
+/* RESPONSIVE */
 
 @media (min-width:600px) {
-  .models {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-
-  .benefits {
-    grid-template-columns:repeat(3,1fr);
-  }
-
-  .hero-grid,
-  .promo-grid,
-  .contact {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .hero {
-    padding:85px 0;
-  }
+  .models {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .benefits {grid-template-columns:repeat(3,1fr)}
+  .hero-grid,.promo-grid,.contact {grid-template-columns:1fr 1fr}
+  .hero {padding:85px 0}
 }
 
 @media (min-width:900px) {
-  .models {
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-
-  .nav {
-    min-height:74px;
-  }
-
-  .section {
-    padding:80px 0;
-  }
+  .models {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nav {min-height:74px}
+  .section {padding:80px 0}
 }
 
 @media (prefers-reduced-motion:reduce) {
-  *,
-  *::before,
-  *::after {
+  *,*::before,*::after {
     scroll-behavior:auto!important;
     transition:none!important;
     animation:none!important;
@@ -639,17 +602,13 @@ footer {
 
     <div class="nav-actions">
       <button class="theme-toggle" id="themeToggle"
-        type="button" aria-label="Ganti tema">
-        ☀
-      </button>
+        type="button" aria-label="Ganti tema">☀</button>
 
       <div class="menu-container">
         <button class="menu-toggle" id="menuToggle"
           type="button" aria-label="Buka menu"
           aria-expanded="false" aria-controls="dropdownMenu">
-          <span></span>
-          <span></span>
-          <span></span>
+          <span></span><span></span><span></span>
         </button>
 
         <nav class="dropdown-menu" id="dropdownMenu" aria-label="Menu utama">
@@ -710,7 +669,7 @@ footer {
     <div class="section-head">
       <span class="kicker">Pilihan unit</span>
       <h2>Temukan Wuling favoritmu.</h2>
-      <p>Pilih model yang ingin kamu cari tahu. Tanyakan harga, stok, warna, dan promo terbaru kepada Stan.</p>
+      <p>Pilih model dan warna yang kamu suka. Tanyakan harga, stok, dan promo terbaru kepada Stan.</p>
     </div>
 
     <div class="models">
@@ -724,6 +683,17 @@ footer {
         <div class="variant"><span>Standard Range</span><strong>Rp163.000.000</strong></div>
         <div class="variant"><span>Long Range</span><strong>Rp182.000.000</strong></div>
         <p class="fine">Harga referensi OTR Bali. Konfirmasi promo terbaru.</p>
+
+        <div class="color-picker">
+          <label for="color-aira">Pilih warna Aira EV</label>
+          <select id="color-aira" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Starry Black</option>
+            <option>Milk Tea</option>
+            <option>Neon Blue</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="Aira EV">Tanya Aira EV →</a>
       </article>
 
@@ -736,6 +706,18 @@ footer {
         <div class="variant"><span>Lite</span><strong>Rp299.000.000</strong></div>
         <div class="variant"><span>Pro</span><strong>Rp329.000.000</strong></div>
         <p class="fine">Harga referensi OTR Bali. Konfirmasi promo terbaru.</p>
+
+        <div class="color-picker">
+          <label for="color-binguo">Pilih warna Binguo EV</label>
+          <select id="color-binguo" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Hitam</option>
+            <option>Putih</option>
+            <option>Abu-abu</option>
+            <option>Warna lainnya</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="New Binguo EV">Tanya Binguo EV →</a>
       </article>
 
@@ -748,6 +730,18 @@ footer {
         <div class="variant"><span>Lite</span><strong>Rp308.000.000</strong></div>
         <div class="variant"><span>Pro</span><strong>Rp348.000.000</strong></div>
         <p class="fine">Harga referensi OTR Bali. Konfirmasi promo terbaru.</p>
+
+        <div class="color-picker">
+          <label for="color-cloud">Pilih warna Cloud EV</label>
+          <select id="color-cloud" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Hitam</option>
+            <option>Putih</option>
+            <option>Abu-abu</option>
+            <option>Warna lainnya</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="New Cloud EV">Tanya Cloud EV →</a>
       </article>
 
@@ -755,6 +749,18 @@ footer {
         <div class="model-icon">🚙</div>
         <h3>Darion EV / PHEV</h3>
         <p>Pilihan MPV elektrifikasi untuk kebutuhan keluarga.</p>
+
+        <div class="color-picker">
+          <label for="color-darion">Pilih warna Darion</label>
+          <select id="color-darion" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Haze Grey</option>
+            <option>Frosty White</option>
+            <option>Starry Black</option>
+            <option>Orchid Purple</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="Darion EV / PHEV">Tanya Darion →</a>
       </article>
 
@@ -762,6 +768,18 @@ footer {
         <div class="model-icon">🚗</div>
         <h3>Alvez</h3>
         <p>SUV compact dengan tampilan modern dan sporty.</p>
+
+        <div class="color-picker">
+          <label for="color-alvez">Pilih warna Alvez</label>
+          <select id="color-alvez" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Hitam</option>
+            <option>Putih</option>
+            <option>Abu-abu</option>
+            <option>Warna lainnya</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="Alvez">Tanya Alvez →</a>
       </article>
 
@@ -769,6 +787,18 @@ footer {
         <div class="model-icon">🚘</div>
         <h3>Almaz</h3>
         <p>Opsi SUV untuk kamu yang butuh ruang dan fitur.</p>
+
+        <div class="color-picker">
+          <label for="color-almaz">Pilih warna Almaz</label>
+          <select id="color-almaz" data-color-select>
+            <option value="Belum menentukan">Pilih warna</option>
+            <option>Hitam</option>
+            <option>Putih</option>
+            <option>Abu-abu</option>
+            <option>Warna lainnya</option>
+          </select>
+        </div>
+
         <a class="model-link" href="#" data-model="Almaz">Tanya Almaz →</a>
       </article>
 
@@ -913,20 +943,18 @@ menuToggle.addEventListener('click', () => {
 
 function closeMenu() {
   dropdownMenu.classList.remove('show');
-  menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-expanded','false');
 }
 
 dropdownMenu.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', closeMenu);
+  link.addEventListener('click',closeMenu);
 });
 
-document.addEventListener('click', event => {
-  if (!event.target.closest('.menu-container')) {
-    closeMenu();
-  }
+document.addEventListener('click',event => {
+  if (!event.target.closest('.menu-container')) closeMenu();
 });
 
-document.addEventListener('keydown', event => {
+document.addEventListener('keydown',event => {
   if (event.key === 'Escape') closeMenu();
 });
 
@@ -949,25 +977,33 @@ function updateThemeButton() {
 
 updateThemeButton();
 
-themeToggle.addEventListener('click', () => {
+themeToggle.addEventListener('click',() => {
   const nextTheme =
     document.documentElement.dataset.theme === 'dark'
       ? 'light'
       : 'dark';
 
   document.documentElement.dataset.theme = nextTheme;
-  localStorage.setItem('stan-theme', nextTheme);
+  localStorage.setItem('stan-theme',nextTheme);
   updateThemeButton();
 });
 
-/* WHATSAPP MODEL LINKS */
+/* WHATSAPP MODEL LINKS + COLOR */
 document.querySelectorAll('[data-model]').forEach(link => {
-  link.addEventListener('click', event => {
+  link.addEventListener('click',event => {
     event.preventDefault();
+
     const model = link.dataset.model;
+    const card = link.closest('.model');
+    const colorSelect = card.querySelector('[data-color-select]');
+
+    const color = colorSelect
+      ? colorSelect.value
+      : 'Belum menentukan';
 
     const message = encodeURIComponent(
-      'Halo Stan, saya mau tanya tentang ' + model +
+      'Halo Stan, saya tertarik dengan ' + model +
+      '. Pilihan warna: ' + color +
       '. Boleh minta info harga, promo, dan stok terbaru?'
     );
 
@@ -980,7 +1016,7 @@ document.querySelectorAll('[data-model]').forEach(link => {
 });
 
 /* CONTACT FORM */
-document.getElementById('leadForm').addEventListener('submit', event => {
+document.getElementById('leadForm').addEventListener('submit',event => {
   event.preventDefault();
 
   const name = document.getElementById('name').value.trim();
